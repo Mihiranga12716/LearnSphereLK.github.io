@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8" />
+  <title>තාක්ෂණ විද්‍යාව (ET)</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #c9d6ff 0%, #e2e2e2 100%);
+      font-family: 'Noto Sans Sinhala', sans-serif;
+      color: #1e2a78;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+
+    .container {
+      background: white;
+      padding: 30px 40px;
+      max-width: 700px;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      text-align: center;
+      animation: fadeInUp 1s ease forwards;
+      opacity: 0;
+    }
+
+    h1 {
+      font-size: 3rem;
+      color: #273e99;
+      margin-bottom: 15px;
+      animation: glowText 2.5s infinite alternate ease-in-out;
+    }
+
+    p.description {
+      font-size: 1.2rem;
+      margin-bottom: 25px;
+      line-height: 1.6;
+    }
+
+    ul {
+      text-align: left;
+      list-style-type: square;
+      color: #3857a6;
+      font-size: 1.3rem;
+      padding-left: 25px;
+      margin-bottom: 30px;
+      animation: fadeInList 2s ease forwards;
+      opacity: 0;
+    }
+
+    ul li {
+      margin-bottom: 12px;
+      padding-left: 5px;
+    }
+
+    a.button {
+      background-color: #273e99;
+      color: white;
+      padding: 15px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 5px 15px rgba(39,62,153,0.4);
+      transition: background-color 0.3s ease;
+      display: inline-block;
+      animation: bounceIn 1.5s ease forwards;
+      opacity: 0;
+    }
+
+    a.button:hover {
+      background-color: #1a2766;
+      box-shadow: 0 8px 20px rgba(26,39,102,0.7);
+    }
+
+    @keyframes glowText {
+      0% {
+        text-shadow: 0 0 5px #5274e0;
+      }
+      100% {
+        text-shadow: 0 0 20px #273e99;
+      }
+    }
+
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInList {
+      0% {
+        opacity: 0;
+        transform: translateX(-20px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes bounceIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.7);
+      }
+      50% {
+        opacity: 1;
+        transform: scale(1.1);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🔧 තාක්ෂණ විද්‍යාව (ET)</h1>
+
+    <p class="description">
+
+    </p>
+
+    <ul>
+      <li>යාන්ත්‍රික (Mechanical)</li>
+      <li>විදුලි පද්ධති (Electrical)</li>
+      <li>නව නිපැයුම් (Innovations)</li>
+    </ul>
+
+    <a href="index.html" class="button">⬅️ මුල් පිටුවට යන්න</a>
+  </div>
+
+</body>
+</html>

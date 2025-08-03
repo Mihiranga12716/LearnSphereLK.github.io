@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8" />
+  <title>තොරතුරු තාක්ෂණය (ICT)</title>
+  <style>
+    /* General styles */
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+      font-family: 'Noto Sans Sinhala', sans-serif;
+      color: #2e2e2e;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+
+    .container {
+      background: white;
+      padding: 30px 40px;
+      max-width: 700px;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      text-align: center;
+      animation: fadeInUp 1s ease forwards;
+      opacity: 0;
+    }
+
+    h1 {
+      font-size: 3rem;
+      color: #008060;
+      margin-bottom: 15px;
+      animation: glowText 2.5s infinite alternate ease-in-out;
+    }
+
+    p.description {
+      font-size: 1.2rem;
+      margin-bottom: 25px;
+      line-height: 1.6;
+    }
+
+    ul {
+      text-align: left;
+      list-style-type: square;
+      color: #006633;
+      font-size: 1.3rem;
+      padding-left: 25px;
+      margin-bottom: 30px;
+      animation: fadeInList 2s ease forwards;
+      opacity: 0;
+    }
+
+    ul li {
+      margin-bottom: 12px;
+      padding-left: 5px;
+    }
+
+    a.button {
+      background-color: #008060;
+      color: white;
+      padding: 15px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 5px 15px rgba(0,128,96,0.4);
+      transition: background-color 0.3s ease;
+      display: inline-block;
+      animation: bounceIn 1.5s ease forwards;
+      opacity: 0;
+    }
+
+    a.button:hover {
+      background-color: #005936;
+      box-shadow: 0 8px 20px rgba(0,89,54,0.7);
+    }
+
+    /* Animations */
+    @keyframes glowText {
+      0% {
+        text-shadow: 0 0 5px #00b377;
+      }
+      100% {
+        text-shadow: 0 0 20px #006633;
+      }
+    }
+
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInList {
+      0% {
+        opacity: 0;
+        transform: translateX(-20px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes bounceIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.7);
+      }
+      50% {
+        opacity: 1;
+        transform: scale(1.1);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>💻 තොරතුරු තාක්ෂණය (ICT)</h1>
+
+    <p class="description">
+  
+    </p>
+
+    <ul>
+      <li>මූලික සංකල්ප</li>
+      <li>මෘදුකාංග</li>
+      <li>ජාලකරණය</li>
+    </ul>
+
+    <a href="index.html" class="button">⬅️ මුල් පිටුවට යන්න</a>
+  </div>
+
+</body>
+</html>
